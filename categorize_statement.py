@@ -53,8 +53,7 @@ except ImportError:
 # ---------------------------------------------------------------------------
 CATEGORY_RULES = {
     "Groceries": [
-        "edeka", "rewe", "aldi", "lidl", "kaufland", "netto", "penny",
-        "dm drogerie", "dm-drogerie", "rossmann", "whole foods",
+        "edeka", "rewe", "aldi", "lidl", "kaufland", "netto", "penny", "whole foods",
         "trader joe", "walmart", "safeway", "kroger", "tesco",
         "sainsbury", "carrefour", "supermarket", "grocery", "sila", "eurogida", "euro gida"
     ],
@@ -62,7 +61,7 @@ CATEGORY_RULES = {
         "netflix", "spotify", "anthropic", "claude sub", "amazon prime",
         "*prime", "youtube premium", "apple.com/bill", "disney+",
         "hbo max", "icloud", "google *", " sub ", " abo", "subscription",
-        "patreon", "audible", "onthatass"
+        "patreon", "audible", "onthatass", "chatgpt", "openai", "midjourney", "stability ai", "fitx",
     ],
     "Transactions": [
         "einzahlung", "uberweisung", "überweisung", "zahlung eingang",
@@ -70,16 +69,29 @@ CATEGORY_RULES = {
         "direct debit", "standing order", "dauerauftrag",
     ],
     "Restaurants": [
-        "sanku", "yangguofu", "doner", "kebap", "döner",
+        "sanku", "yangguofu", "doner", "kebap", "döner", "burger king", "mcdonald", "restaurant", "cafe", "kebab",
+        "pizzeria", "pizza hut", "subway", "starbucks", "coffee", "café", "cafe", "bistro", "diner",
     ],
     "Shopping": [
-        "amazon", "zalando", "ebay", "new yorker", "h&m"
+        "amazon", "zalando", "ebay", "new yorker", "h&m",
+        "zara", "asos", "shein", "primark", "hm.com", "zalandode", "ebay.de",
+        "ikea", "mediamarkt", "saturn", "conrad", "otto", "real.de", "lidl", "dm", "dm drogerie",
+         "dm-drogerie", "rossmann", "tedi", 
     ],
     "Travel": [
         "flix", "db", "detusche bahn",
     ],
     "Scooter": [
         "lime", "voi", "bolt", "nextbike",
+    ],
+    "Investments": [
+        "trading 212", 
+    ],
+    "Zinsen / Fees": [
+        "sollzinsen",
+    ], 
+    "Clubs": [
+        "resident advisor", "club", "bar",
     ]
     # Feel free to split "Other" further, e.g.:
     # "Dining": ["burger king", "mcdonald", "restaurant", "cafe"],
