@@ -1,0 +1,110 @@
+{
+  "_about": "Categories and sub-categories the ML categorizer can choose from. There are no keyword rules here: each description is natural-language guidance the models read. Add, rename or remove entries freely; the app picks up changes on restart. Keep 'Payments & Credits' (money coming in) and 'Other' (fallback).",
+  "categories": [
+    {
+      "name": "Groceries",
+      "subcategories": [
+        {"name": "Supermarkets", "description": "supermarket or discount grocery store chain buying food and household basics, e.g. Edeka, Rewe, Aldi, Lidl, Kaufland, Netto, Penny, Tesco, Walmart"},
+        {"name": "Ethnic & Specialty Markets", "description": "international, Turkish, Arabic, Asian or specialty food market, butcher, organic shop"},
+        {"name": "Kiosk & Späti", "description": "late-night kiosk, Späti, corner shop, convenience store, petrol station shop, snacks and drinks"}
+      ]
+    },
+    {
+      "name": "Dining Out",
+      "subcategories": [
+        {"name": "Restaurants", "description": "sit-down restaurant, Asian, Chinese, Italian, Vietnamese, Indian restaurant meal"},
+        {"name": "Fast Food & Takeaway", "description": "fast food, Döner, kebab, burger, pizza, Imbiss takeaway, McDonald's, Burger King, Subway"},
+        {"name": "Cafés & Bakeries", "description": "coffee shop, café, bakery, Bäckerei, Starbucks, breakfast"},
+        {"name": "Food Delivery", "description": "food delivery app or service such as Lieferando, Wolt, Uber Eats, Deliveroo"}
+      ]
+    },
+    {
+      "name": "Shopping",
+      "subcategories": [
+        {"name": "Clothing & Shoes", "description": "fashion, clothing and shoe retailer or online fashion shop, e.g. Zalando, H&M, Zara, New Yorker, Primark, About You"},
+        {"name": "Drugstore & Personal Care", "description": "drugstore, cosmetics, toiletries, personal care, e.g. dm Drogerie, Rossmann, Müller, Douglas"},
+        {"name": "Online Marketplaces", "description": "general online marketplace or retailer such as Amazon, eBay, Temu, AliExpress, Otto"},
+        {"name": "Electronics", "description": "electronics, computers, phones, gadgets, e.g. MediaMarkt, Saturn, Apple Store, Conrad"},
+        {"name": "Home & Furniture", "description": "furniture, home goods, DIY and hardware store, e.g. IKEA, Bauhaus, OBI, Tedi, Action"}
+      ]
+    },
+    {
+      "name": "Transport",
+      "subcategories": [
+        {"name": "Public Transit", "description": "local public transport ticket, bus, tram, metro, BVG, Deutschlandticket, S-Bahn"},
+        {"name": "Scooters & Bike Sharing", "description": "e-scooter or bike sharing rental ride, e.g. Lime, Tier, Voi, Bolt scooter, Nextbike, Call a Bike"},
+        {"name": "Taxi & Ride-hailing", "description": "taxi or ride-hailing trip, Uber, Bolt ride, FreeNow"},
+        {"name": "Car & Fuel", "description": "fuel at a petrol station, car sharing, parking, car repair, Shell, Aral, ShareNow"}
+      ]
+    },
+    {
+      "name": "Travel",
+      "subcategories": [
+        {"name": "Trains & Long-distance Buses", "description": "long-distance train or coach ticket, Deutsche Bahn DB, FlixBus, Flix SE, BlaBlaCar"},
+        {"name": "Flights", "description": "airline ticket, Lufthansa, Ryanair, easyJet, Eurowings, airport"},
+        {"name": "Accommodation", "description": "hotel, hostel, holiday apartment, Airbnb, Booking.com"}
+      ]
+    },
+    {
+      "name": "Subscriptions & Digital",
+      "subcategories": [
+        {"name": "AI & Software", "description": "software or AI subscription, Anthropic Claude, OpenAI ChatGPT, Midjourney, Adobe, Microsoft, GitHub"},
+        {"name": "Streaming & Media", "description": "video or music streaming and media subscription, Netflix, Spotify, Disney+, YouTube Premium, Audible, Amazon Prime"},
+        {"name": "Cloud & Apps", "description": "cloud storage, app store purchase, iCloud, Google, Apple.com bill, Patreon, online membership"}
+      ]
+    },
+    {
+      "name": "Health & Fitness",
+      "subcategories": [
+        {"name": "Gym & Sports", "description": "gym membership, fitness studio, sports club, sports nutrition or supplements, FitX, McFit, Urban Sports Club, fitness apparel brand"},
+        {"name": "Pharmacy & Medical", "description": "pharmacy Apotheke, doctor, dentist, medical or health care costs"}
+      ]
+    },
+    {
+      "name": "Entertainment",
+      "subcategories": [
+        {"name": "Events & Tickets", "description": "event, concert, cinema, museum, theatre or club tickets, Resident Advisor, Eventim"},
+        {"name": "Bars & Nightlife", "description": "bar, pub, club, nightlife, drinks out"},
+        {"name": "Hobbies & Games", "description": "games, hobbies, books, Steam, PlayStation, bookstore"}
+      ]
+    },
+    {
+      "name": "Housing & Bills",
+      "subcategories": [
+        {"name": "Rent", "description": "rent, Miete, housing payment, landlord"},
+        {"name": "Utilities", "description": "electricity, gas, water, heating, Strom, Vattenfall"},
+        {"name": "Phone & Internet", "description": "mobile phone or internet contract, Telekom, Vodafone, O2, Congstar"}
+      ]
+    },
+    {
+      "name": "Services",
+      "subcategories": [
+        {"name": "Postal & Shipping", "description": "post office, postage, parcel shipping, Deutsche Post, DHL, Hermes"},
+        {"name": "Mobile Payments & Individuals", "description": "payment to a person or small vendor through a card reader such as SumUp, PayPal, Zettle, or a person's name"},
+        {"name": "Education", "description": "university fees, courses, school, books for study, Semesterbeitrag"},
+        {"name": "Personal Services", "description": "hairdresser, barber, laundry, repairs, cleaning"}
+      ]
+    },
+    {
+      "name": "Fees & Finance",
+      "subcategories": [
+        {"name": "Interest & Fees", "description": "interest charge, Sollzinsen, Zinsen, bank fee, card fee, late fee, foreign transaction fee"},
+        {"name": "Investments", "description": "brokerage or investment deposit, Trading 212, Trade Republic, Scalable Capital, crypto exchange"},
+        {"name": "Insurance", "description": "insurance premium, Versicherung, health, liability or travel insurance"}
+      ]
+    },
+    {
+      "name": "Payments & Credits",
+      "subcategories": [
+        {"name": "Card Payments", "description": "payment received to the card account, Einzahlung, deposit, Gutschrift, transfer in, Überweisung"},
+        {"name": "Refunds", "description": "refund, return, chargeback, Erstattung, money credited back by a merchant"}
+      ]
+    },
+    {
+      "name": "Other",
+      "subcategories": [
+        {"name": "Uncategorized", "description": "unknown or unclear transaction"}
+      ]
+    }
+  ]
+}
