@@ -1,0 +1,112 @@
+{
+ "month": "2026-04",
+ "opening": 95.5,
+ "closing": -515.16,
+ "transactions": [
+  {
+   "date": "2026-04-01",
+   "amount": 57.04,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-04-05",
+   "amount": 48.37,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-04-07",
+   "amount": 43.78,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-04-07",
+   "amount": 32.16,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-04-08",
+   "amount": 87.29,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-04-09",
+   "amount": 17.94,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-04-09",
+   "amount": 72.72,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-04-09",
+   "amount": 3.35,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-04-10",
+   "amount": -300.0,
+   "desc": "Einzahlung Bareinzahlung"
+  },
+  {
+   "date": "2026-04-12",
+   "amount": 75.65,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-04-13",
+   "amount": 29.08,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-04-15",
+   "amount": 61.15,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-04-16",
+   "amount": 75.45,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-04-17",
+   "amount": 20.12,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-04-21",
+   "amount": 37.61,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-04-24",
+   "amount": 50.49,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-04-27",
+   "amount": 40.03,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-04-27",
+   "amount": 64.19,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-04-30",
+   "amount": 25.57,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-04-30",
+   "amount": 57.32,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-04-30",
+   "amount": 11.35,
+   "desc": "Burger King 1123"
+  }
+ ]
+}

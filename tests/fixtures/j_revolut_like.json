@@ -1,0 +1,257 @@
+{
+ "month": "2026-02",
+ "opening": 120.0,
+ "closing": -1400.3,
+ "transactions": [
+  {
+   "date": "2026-02-02",
+   "amount": 58.07,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-02-02",
+   "amount": 25.65,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-02-03",
+   "amount": 25.37,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-02-03",
+   "amount": 43.62,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-02-04",
+   "amount": 75.55,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-02-04",
+   "amount": 34.14,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-02-04",
+   "amount": -500.0,
+   "desc": "Top-up by *1234"
+  },
+  {
+   "date": "2026-02-05",
+   "amount": 24.35,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-02-05",
+   "amount": 48.12,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-02-07",
+   "amount": 53.17,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-02-10",
+   "amount": 8.73,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-02-12",
+   "amount": 55.1,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-02-13",
+   "amount": 30.7,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-02-13",
+   "amount": 82.66,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-02-13",
+   "amount": 16.0,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-02-15",
+   "amount": 12.43,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-02-16",
+   "amount": 27.01,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-02-16",
+   "amount": 2.29,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-02-16",
+   "amount": 35.67,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-02-16",
+   "amount": 62.17,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-02-16",
+   "amount": 79.1,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-02-17",
+   "amount": 39.77,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-02-17",
+   "amount": 46.38,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-02-17",
+   "amount": 49.1,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-02-17",
+   "amount": 42.89,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-02-17",
+   "amount": 89.47,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-02-18",
+   "amount": 57.24,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-02-18",
+   "amount": 29.43,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-02-18",
+   "amount": -45.0,
+   "desc": "Payment from Max Mustermann"
+  },
+  {
+   "date": "2026-02-19",
+   "amount": 3.1,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-02-20",
+   "amount": 14.74,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-02-21",
+   "amount": 9.49,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-02-21",
+   "amount": 61.9,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-02-21",
+   "amount": 8.82,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-02-21",
+   "amount": 26.6,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-02-22",
+   "amount": 7.81,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-02-22",
+   "amount": 62.91,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-02-22",
+   "amount": 27.6,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-02-23",
+   "amount": 79.36,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-02-23",
+   "amount": 46.49,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-02-23",
+   "amount": 86.13,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-02-24",
+   "amount": 24.19,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-02-24",
+   "amount": 20.06,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-02-24",
+   "amount": 87.86,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-02-24",
+   "amount": 28.79,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-02-25",
+   "amount": 56.29,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-02-26",
+   "amount": 67.85,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-02-27",
+   "amount": 64.92,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-02-27",
+   "amount": 72.81,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-02-27",
+   "amount": 53.4,
+   "desc": "Apotheke am Markt"
+  }
+ ]
+}

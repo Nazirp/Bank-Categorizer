@@ -1,0 +1,127 @@
+{
+ "month": "2026-07",
+ "opening": 1200.0,
+ "closing": 2299.59,
+ "transactions": [
+  {
+   "date": "2026-07-01",
+   "amount": 15.31,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-07-02",
+   "amount": 81.16,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-07-03",
+   "amount": 20.3,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-07-04",
+   "amount": 56.01,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-07-05",
+   "amount": -1980.0,
+   "desc": "Lohn Juli Beispiel GmbH"
+  },
+  {
+   "date": "2026-07-07",
+   "amount": 16.28,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-07-10",
+   "amount": 14.68,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-07-11",
+   "amount": 6.63,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-07-13",
+   "amount": 44.37,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-07-13",
+   "amount": 18.77,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-07-13",
+   "amount": 57.83,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-07-16",
+   "amount": 12.15,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-07-16",
+   "amount": 44.27,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-07-16",
+   "amount": 62.9,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-07-17",
+   "amount": 20.06,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-07-18",
+   "amount": 37.03,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-07-19",
+   "amount": 85.87,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-07-20",
+   "amount": 61.51,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-07-21",
+   "amount": -39.95,
+   "desc": "Erstattung Zalando"
+  },
+  {
+   "date": "2026-07-23",
+   "amount": 47.36,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-07-24",
+   "amount": 67.15,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-07-25",
+   "amount": 61.89,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-07-31",
+   "amount": 55.0,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-07-31",
+   "amount": 33.83,
+   "desc": "Netflix.com"
+  }
+ ]
+}

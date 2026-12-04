@@ -1,0 +1,122 @@
+{
+ "month": "2026-01",
+ "opening": 1500.0,
+ "closing": 1264.99,
+ "transactions": [
+  {
+   "date": "2026-01-12",
+   "amount": 9.98,
+   "desc": "AMAZON.COM*2K4LM"
+  },
+  {
+   "date": "2026-01-13",
+   "amount": 44.52,
+   "desc": "SPOTIFY USA"
+  },
+  {
+   "date": "2026-01-13",
+   "amount": 24.74,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-01-14",
+   "amount": 37.75,
+   "desc": "SPOTIFY USA"
+  },
+  {
+   "date": "2026-01-14",
+   "amount": 68.19,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-01-15",
+   "amount": 13.2,
+   "desc": "WHOLE FOODS MKT #10234"
+  },
+  {
+   "date": "2026-01-15",
+   "amount": -1000.0,
+   "desc": "ONLINE PAYMENT - THANK YOU"
+  },
+  {
+   "date": "2026-01-16",
+   "amount": 10.02,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-01-17",
+   "amount": 62.43,
+   "desc": "SHELL OIL 5744"
+  },
+  {
+   "date": "2026-01-19",
+   "amount": 26.79,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-01-20",
+   "amount": 89.69,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-01-20",
+   "amount": 14.28,
+   "desc": "TARGET 00012345"
+  },
+  {
+   "date": "2026-01-21",
+   "amount": 52.54,
+   "desc": "SPOTIFY USA"
+  },
+  {
+   "date": "2026-01-22",
+   "amount": 50.43,
+   "desc": "CHIPOTLE 2231"
+  },
+  {
+   "date": "2026-01-22",
+   "amount": 10.15,
+   "desc": "AMAZON.COM*2K4LM"
+  },
+  {
+   "date": "2026-01-23",
+   "amount": 17.03,
+   "desc": "SHELL OIL 5744"
+  },
+  {
+   "date": "2026-01-24",
+   "amount": 80.08,
+   "desc": "AMAZON.COM*2K4LM"
+  },
+  {
+   "date": "2026-01-26",
+   "amount": 8.62,
+   "desc": "SHELL OIL 5744"
+  },
+  {
+   "date": "2026-01-26",
+   "amount": 40.0,
+   "desc": "CHIPOTLE 2231"
+  },
+  {
+   "date": "2026-01-27",
+   "amount": 12.54,
+   "desc": "TARGET 00012345"
+  },
+  {
+   "date": "2026-01-29",
+   "amount": 35.69,
+   "desc": "TARGET 00012345"
+  },
+  {
+   "date": "2026-01-29",
+   "amount": 20.48,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-02-03",
+   "amount": 35.84,
+   "desc": "AMAZON.COM*2K4LM"
+  }
+ ]
+}

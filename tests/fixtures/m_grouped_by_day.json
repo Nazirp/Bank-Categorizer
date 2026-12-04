@@ -1,0 +1,162 @@
+{
+ "month": "2026-10",
+ "opening": 640.0,
+ "closing": 1911.52,
+ "transactions": [
+  {
+   "date": "2026-10-03",
+   "amount": 22.05,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-10-03",
+   "amount": 45.62,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-10-03",
+   "amount": 16.58,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-10-03",
+   "amount": 9.11,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-10-04",
+   "amount": 45.63,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-10-06",
+   "amount": 21.65,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-10-07",
+   "amount": 69.4,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-10-07",
+   "amount": 42.93,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-10-07",
+   "amount": 59.42,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-10-09",
+   "amount": 80.26,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-10-10",
+   "amount": 76.37,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-10-10",
+   "amount": 65.83,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-10-11",
+   "amount": 11.96,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-10-12",
+   "amount": 74.3,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-10-13",
+   "amount": 2.59,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-10-13",
+   "amount": 20.74,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-10-14",
+   "amount": 34.58,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-10-14",
+   "amount": 60.55,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-10-14",
+   "amount": 12.89,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-10-15",
+   "amount": 64.66,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-10-15",
+   "amount": 11.59,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-10-15",
+   "amount": -2500.0,
+   "desc": "Gehalt Oktober"
+  },
+  {
+   "date": "2026-10-16",
+   "amount": 63.23,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-10-17",
+   "amount": 43.15,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-10-20",
+   "amount": 38.55,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-10-23",
+   "amount": 33.88,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-10-23",
+   "amount": 18.2,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-10-27",
+   "amount": 88.68,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-10-29",
+   "amount": 58.95,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-10-31",
+   "amount": 14.88,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-10-31",
+   "amount": 20.25,
+   "desc": "IKEA Tempelhof"
+  }
+ ]
+}

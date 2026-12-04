@@ -1,0 +1,102 @@
+{
+ "month": "2026-03",
+ "opening": 812.1,
+ "closing": 1099.92,
+ "transactions": [
+  {
+   "date": "2026-03-04",
+   "amount": 60.54,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-03-05",
+   "amount": 26.55,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-03-05",
+   "amount": 86.27,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-03-08",
+   "amount": 41.23,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-03-08",
+   "amount": 31.51,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-03-11",
+   "amount": 86.64,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-03-12",
+   "amount": 23.31,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-03-12",
+   "amount": 42.43,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-03-12",
+   "amount": 57.41,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-03-15",
+   "amount": 46.52,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-03-15",
+   "amount": -400.0,
+   "desc": "Zahlung erhalten - Danke"
+  },
+  {
+   "date": "2026-03-20",
+   "amount": 23.51,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-03-21",
+   "amount": 36.67,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-03-23",
+   "amount": 23.84,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-03-27",
+   "amount": 9.99,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-03-29",
+   "amount": 14.66,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-03-30",
+   "amount": 15.66,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-03-31",
+   "amount": 39.91,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-03-31",
+   "amount": 21.17,
+   "desc": "Zalando SE"
+  }
+ ]
+}

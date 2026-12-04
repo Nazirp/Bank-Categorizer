@@ -369,9 +369,19 @@
   const MAX_FILES = 12;
   const STORE_KEY = "bank-categorizer.statements.v1";
   const CREDIT = "Payments & Credits";
-  const fmt = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR" });
-  const fmt0 = new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
-  const money = v => v == null ? "–" : fmt.format(v);
+  // Amounts are shown in each statement's own currency; totals use the most common one.
+  let CUR = "EUR";
+  const formatters = {};
+  const nf = (cur, digits) => formatters[cur + digits] ??= new Intl.NumberFormat("de-DE",
+    { style: "currency", currency: cur || "EUR", minimumFractionDigits: digits, maximumFractionDigits: digits });
+  const money = (v, cur = CUR) => v == null ? "–" : nf(cur, 2).format(v);
+  const fmt0 = { format: v => nf(CUR, 0).format(v) };
+  const currencies = () => [...new Set(statements.map(s => s.currency || "EUR"))];
+  const mainCurrency = () => {
+    const count = {};
+    statements.forEach(s => { const c = s.currency || "EUR"; count[c] = (count[c] || 0) + 1; });
+    return Object.entries(count).sort((a, b) => b[1] - a[1])[0]?.[0] || "EUR";
+  };
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -468,11 +478,13 @@
 
   /* ------------------------------------------------------------ deck + grid */
   function renderDeck() {
+    CUR = mainCurrency();
     const n = statements.length;
     const total = statements.reduce((a, s) => a + spent(s), 0);
     const txCount = statements.reduce((a, s) => a + s.transactions.filter(isSpend).length, 0);
     $("deck-total").textContent = n ? money(total) : "–";
-    $("deck-total-hint").textContent = n ? `${txCount} purchases across ${n} month${n > 1 ? "s" : ""}` : "Across all loaded months";
+    $("deck-total-hint").textContent = n ? `${txCount} purchases across ${n} month${n > 1 ? "s" : ""}` +
+      (currencies().length > 1 ? ` · mixed currencies (${currencies().join(", ")})` : "") : "Across all loaded months";
     $("deck-avg").textContent = n ? money(total / n) : "–";
     $("deck-avg-hint").textContent = txCount ? `≈ ${money(total / txCount)} per purchase` : " ";
     $("deck-months").textContent = `${n}/${MAX_FILES}`;
@@ -516,14 +528,14 @@
       const cats = byKey(s.transactions.filter(isSpend), t => t.category);
       const total = spent(s);
       const mix = [...cats].sort((a, b) => b[1].total - a[1].total)
-        .map(([c, v]) => `<span style="flex:${v.total};background:${colorOf(c)}" title="${esc(c)}: ${money(v.total)}"></span>`).join("");
+        .map(([c, v]) => `<span style="flex:${v.total};background:${colorOf(c)}" title="${esc(c)}: ${money(v.total, s.currency)}"></span>`).join("");
       const bal = s.closing_balance;
       return `<button class="tile${compact ? " compact" : ""}${justAdded.has(s.id) ? " pop" : ""}" data-id="${s.id}" aria-label="Open ${esc(monthName(s.month))} ${monthYear(s.month)} statement">
         <div><div class="t-month">${esc(monthName(s.month))} <span class="t-year">${monthYear(s.month)}</span></div></div>
         <div>
           <div class="t-label">${bal != null ? "Balance" : "Spent"}</div>
-          <div class="t-balance num">${money(bal != null ? bal : total)}</div>
-          <div class="t-foot">${bal != null ? `Spent ${money(total)} · ` : ""}${s.transactions.length} transactions</div>
+          <div class="t-balance num">${money(bal != null ? bal : total, s.currency)}</div>
+          <div class="t-foot">${bal != null ? `Spent ${money(total, s.currency)} · ` : ""}${s.transactions.length} transactions</div>
           <div class="t-mix">${mix}</div>
         </div></button>`;
     }).join("");
@@ -585,6 +597,7 @@
   };
 
   function renderAnalysis() {
+    CUR = mainCurrency();
     const sec = $("analysis");
     sec.hidden = statements.length === 0;
     if (sec.hidden) return;
@@ -794,14 +807,18 @@
   function renderDetail() {
     const s = statements.find(x => x.id === openId);
     if (!s) return;
+    CUR = s.currency || "EUR";
     const spends = s.transactions.filter(isSpend);
     const total = spent(s);
     $("d-title").textContent = `${monthName(s.month)} ${monthYear(s.month)}`;
-    $("d-subtitle").textContent = [s.period_start && `${s.period_start} → ${s.period_end}`, s.filename].filter(Boolean).join(" · ");
+    $("d-subtitle").textContent = [s.kind, s.period_start && `${s.period_start} → ${s.period_end}`, s.filename,
+      s.method === "ocr" ? "read from a scan" : ""].filter(Boolean).join(" · ");
     $("d-spent").textContent = money(total);
     $("d-credits").textContent = money(credits(s));
     $("d-balance").textContent = money(s.closing_balance);
-    $("d-balance-hint").textContent = s.opening_balance != null ? `from ${money(s.opening_balance)}` : "";
+    $("d-balance-hint").textContent = [s.opening_balance != null ? `from ${money(s.opening_balance)}` : "",
+      s.reconciled === true ? "✓ adds up with the transactions" : s.reconciled === false ? "⚠ doesn't add up: transactions may be missing" : ""]
+      .filter(Boolean).join(" · ");
     $("d-count").textContent = s.transactions.length;
     $("d-count-hint").textContent = spends.length ? `avg purchase ${money(total / spends.length)}` : "";
 
@@ -850,11 +867,12 @@
   function renderTxTable() {
     const s = statements.find(x => x.id === openId);
     if (!s) return;
+    CUR = s.currency || "EUR";
     const q = detailView.q.toLowerCase();
     const rows = s.transactions.filter(t =>
       (!detailView.cat || t.category === detailView.cat) &&
       (!detailView.sub || t.subcategory === detailView.sub) &&
-      (!q || `${t.description} ${t.location} ${t.category} ${t.subcategory}`.toLowerCase().includes(q)));
+      (!q || `${t.description} ${t.location} ${t.details || ""} ${t.category} ${t.subcategory}`.toLowerCase().includes(q)));
     $("d-filter").innerHTML = detailView.cat
       ? `<button class="filter-tag" id="clear-filter">${esc(detailView.cat)}${detailView.sub ? " › " + esc(detailView.sub) : ""} ✕</button>` : "";
     const srcLabel = { llm: "AI", memory: "AI", similar: "similar", you: "you", embedding: "guess", credit: "" };
@@ -864,7 +882,7 @@
         const src = srcLabel[t.source] ?? "";
         return `<tr>
           <td class="num" style="white-space:nowrap">${t.date.slice(8, 10)}.${t.date.slice(5, 7)}.</td>
-          <td>${esc(t.description)}${t.location ? ` <span class="loc">${esc(t.location)}</span>` : ""}</td>
+          <td>${esc(t.description)}${t.location ? ` <span class="loc">${esc(t.location)}</span>` : ""}${t.details ? `<div class="loc">${esc(t.details)}</div>` : ""}</td>
           <td>${t.amount < 0 ? `<span class="muted">${esc(t.subcategory)}</span>` :
             `<button class="chip" data-tx="${i}" title="${esc(t.note ? "Model said: " + t.note : "")}">${esc(t.category)} › ${esc(t.subcategory)}${src ? ` <span class="src">${src}</span>` : ""}</button>`}</td>
           <td class="r ${t.amount < 0 ? "neg" : ""}">${money(t.amount)}</td></tr>`;

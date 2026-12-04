@@ -1,0 +1,147 @@
+{
+ "month": "2026-08",
+ "opening": 1340.12,
+ "closing": 1954.37,
+ "transactions": [
+  {
+   "date": "2026-08-05",
+   "amount": 18.83,
+   "desc": "AMAZON.COM*2K4LM"
+  },
+  {
+   "date": "2026-08-05",
+   "amount": 46.68,
+   "desc": "STARBUCKS STORE 1123"
+  },
+  {
+   "date": "2026-08-08",
+   "amount": 46.93,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-08-08",
+   "amount": 14.46,
+   "desc": "SHELL OIL 5744"
+  },
+  {
+   "date": "2026-08-10",
+   "amount": 24.16,
+   "desc": "WHOLE FOODS MKT #10234"
+  },
+  {
+   "date": "2026-08-10",
+   "amount": 41.81,
+   "desc": "SPOTIFY USA"
+  },
+  {
+   "date": "2026-08-11",
+   "amount": 79.14,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-08-13",
+   "amount": 23.17,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-08-14",
+   "amount": 48.7,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-08-14",
+   "amount": -600.0,
+   "desc": "PAYMENT - THANK YOU"
+  },
+  {
+   "date": "2026-08-17",
+   "amount": 7.36,
+   "desc": "SHELL OIL 5744"
+  },
+  {
+   "date": "2026-08-19",
+   "amount": 79.72,
+   "desc": "STARBUCKS STORE 1123"
+  },
+  {
+   "date": "2026-08-21",
+   "amount": 68.88,
+   "desc": "WHOLE FOODS MKT #10234"
+  },
+  {
+   "date": "2026-08-21",
+   "amount": 46.68,
+   "desc": "CHIPOTLE 2231"
+  },
+  {
+   "date": "2026-08-22",
+   "amount": 24.82,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-08-22",
+   "amount": -24.99,
+   "desc": "AMAZON.COM REFUND"
+  },
+  {
+   "date": "2026-08-23",
+   "amount": 70.29,
+   "desc": "WHOLE FOODS MKT #10234"
+  },
+  {
+   "date": "2026-08-23",
+   "amount": 50.97,
+   "desc": "STARBUCKS STORE 1123"
+  },
+  {
+   "date": "2026-08-23",
+   "amount": 55.34,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-08-25",
+   "amount": 39.02,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-08-27",
+   "amount": 81.0,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-08-29",
+   "amount": 48.34,
+   "desc": "STARBUCKS STORE 1123"
+  },
+  {
+   "date": "2026-08-31",
+   "amount": 74.7,
+   "desc": "AMAZON.COM*2K4LM"
+  },
+  {
+   "date": "2026-08-31",
+   "amount": 70.33,
+   "desc": "CHIPOTLE 2231"
+  },
+  {
+   "date": "2026-09-02",
+   "amount": 40.18,
+   "desc": "SHELL OIL 5744"
+  },
+  {
+   "date": "2026-09-02",
+   "amount": 13.51,
+   "desc": "CVS/PHARMACY #4411"
+  },
+  {
+   "date": "2026-09-02",
+   "amount": 41.01,
+   "desc": "STARBUCKS STORE 1123"
+  },
+  {
+   "date": "2026-09-03",
+   "amount": 83.21,
+   "desc": "SPOTIFY USA"
+  }
+ ]
+}

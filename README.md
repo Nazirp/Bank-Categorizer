@@ -9,6 +9,9 @@ sent anywhere.
 
 ## Features
 
+- **Reads almost any statement PDF**: any bank, German or English, bank
+  accounts and credit cards, scanned paper statements too. Anything that
+  isn't a statement is politely refused.
 - **Drop in up to 12 statements**, one per month. Each becomes a tile that
   shows the month and the balance. The grid resizes as months are added.
 - **Click a month** to open it full screen: spending, payments, balance,
@@ -49,6 +52,8 @@ in `~/.cache/huggingface`); after that the app works offline. Each start takes
 roughly 15–40 seconds to load the models; the status pill in the top-right
 corner shows when they are ready.
 
+Use `--port 8001` to run on another port.
+
 Terminal version:
 
 ```bash
@@ -80,6 +85,14 @@ and never counted as spending.
 On my first real statement this got 22 of 24 merchants right with no
 corrections; the rest took one click each.
 
+### Model licenses
+
+- `paraphrase-multilingual-MiniLM-L12-v2`: Apache-2.0.
+- `Qwen2.5-3B-Instruct`: [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE),
+  non-commercial use only. Fine for this personal project; for anything
+  commercial, switch to `Qwen/Qwen2.5-1.5B-Instruct` (Apache-2.0) with
+  `CATEGORIZER_LLM_MODEL`.
+
 ### Settings
 
 | Environment variable | Effect |
@@ -93,23 +106,39 @@ Keep the `Payments & Credits` and `Other` categories.
 
 ## Supported statements
 
-Built and tested against a German credit-card statement (Advanzia /
-Gebührenfrei Mastercard). Other statements work when each transaction is one
-line starting with a date (`03.08.2026`, `03/08/26`) and ending with an amount
-(`15,79`, `1.234,56`), with purchases positive. Bank-account statements that
-show spending as negative, separate debit/credit columns, other date formats
-and scanned PDFs are not supported yet; see the roadmap.
+No bank-specific setup. The reader looks at the page the way a person would:
+it finds lines with a date followed by an amount, works out what each column
+means, and decides which direction is money out. It handles:
+
+| | Examples |
+|---|---|
+| Dates | `03.08.2026`, `03.08.26`, `03.08.` (year inferred), `08/03/2026` (US order detected), `2026-08-03`, `3. August 2026`, `03 Aug 2026`, `Aug 3, 2026`, date headings above a group of bookings, date on the line under the merchant |
+| Amounts | `1.234,56`, `1,234.56`, `-15,79 €`, `+2.450,00`, `15,79-`, `23,45 S` / `H`, `600.00 CR` / `DR`, `£12.00 OD`, `(12.00)`, `€58.07`, `-$500.00` |
+| Columns | single signed amount; separate debit/credit columns (Soll/Haben, Paid out/Paid in, Money out/Money in); running balance; foreign-currency amount next to the charged amount |
+| Text | bookings spread over several lines are joined; booking types (Kartenzahlung, Lastschrift, …) and reference numbers are moved to a details field so the merchant name is what gets categorized |
+| Statement details | billing period, month, opening/closing balance (Alter/Neuer Saldo, Kontostand, Previous/New Balance, brought/carried forward, …), currency, bank account vs. credit card |
+| Scans | pages without a text layer are read with on-device OCR (macOS Vision via [`ocrmac`](https://github.com/straussmaximilian/ocrmac)); on other systems scans are not supported |
+
+When opening and closing balances are found, the app checks that they add up
+with the transactions and shows "✓ adds up" (or a warning that transactions
+may be missing) in the statement view.
+
+It is tested against 14 made-up statements in different layouts plus my real
+Advanzia statement; see [Tests](#tests). Real-world PDFs can still surprise it;
+if one fails, `python categorize_statement.py --debug file.pdf` prints the
+lines the reader sees.
 
 ## Project structure
 
 | File | What it does |
 |---|---|
 | [`app.py`](app.py) | Flask server and JSON API |
-| [`statement_parser.py`](statement_parser.py) | PDF → transactions, billing period, month, opening/closing balance |
+| [`statement_parser.py`](statement_parser.py) | Any statement PDF → transactions, period, month, balances, currency (OCR for scans) |
 | [`ml_categorizer.py`](ml_categorizer.py) | The categorizing pipeline (memory → similarity → LLM → embeddings) |
 | [`taxonomy.json`](taxonomy.json) | Categories and sub-categories with descriptions |
 | [`templates/index.html`](templates/index.html) | The single-page UI: grid, detail view, deck, analysis |
 | [`categorize_statement.py`](categorize_statement.py) | Terminal version |
+| [`tests/`](tests) | Made-up statements in 14 layouts, their answer keys, and the checker |
 
 API (all local):
 
@@ -119,6 +148,20 @@ API (all local):
 | `POST /api/corrections` | Save a category correction for a merchant |
 | `GET /api/taxonomy` | The category tree |
 | `GET /api/status` | Model loading status |
+
+## Tests
+
+```bash
+.venv/bin/python tests/check_parser.py        # all fixtures, about 2 seconds
+.venv/bin/python tests/check_parser.py -v uk  # one layout, show missed/extra rows
+```
+
+`tests/fixtures/` holds made-up statements (German Girokonto, Soll/Haben,
+UK current account, US credit card, N26-style, S/H suffix, trailing minus,
+a scan, Revolut-style, Amex-style, no header, grouped by day, date below the
+merchant) and one PDF that is not a statement. Each has an answer key; a
+fixture passes when every transaction, both balances and the month match.
+To regenerate them: `pip install reportlab` and run `tests/make_fixtures.py`.
 
 ## Privacy
 
@@ -132,14 +175,19 @@ API (all local):
 
 ## Roadmap
 
-- [ ] Read any statement PDF: other banks, date and amount formats,
+- [x] Read any statement PDF: other banks, date and amount formats,
       debit/credit columns, bank accounts, scanned PDFs
-- [ ] Recognize whether a PDF is a statement at all
+- [x] Recognize whether a PDF is a statement at all
+- [ ] Merge merchant names that differ only by city ("Starbucks Coffee" vs.
+      "Starbucks Coffee Berlin") so memory and recurring merchants line up
+- [ ] Convert mixed currencies when totals span several
 - [ ] Budgets per category
 - [ ] Export the analysis (CSV / PDF)
 
 ## Version history
 
+- **v1.1**: reads any statement layout, scans via OCR, statement detection,
+  balance check, per-statement currency.
 - **v1.0**: ML categorizing with Hugging Face models, categories with
   sub-categories, multi-statement grid, overview deck and group analysis.
 - **v0**: single statement, keyword rules.

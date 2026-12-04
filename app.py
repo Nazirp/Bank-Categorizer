@@ -9,7 +9,9 @@ then open http://127.0.0.1:8000, drop in up to 12 statement PDFs and
 explore them.
 
 How it fits together:
-  - statement_parser.py reads a PDF into transactions + balance + month.
+  - statement_parser.py reads any statement PDF (any bank, layout or
+    language it can recognize, scans via on-device OCR) into transactions,
+    balances and the statement month.
   - ml_categorizer.py gives every transaction a category and sub-category
     using local ML models (see that file for how).
   - templates/index.html is a single-page app: it uploads each PDF to
@@ -65,11 +67,9 @@ def analyze_statement():
     except Exception:  # noqa: BLE001 - pdfplumber raises many different types
         return error(f"Couldn't read “{uploaded.filename}”. It may be damaged or password-protected.")
 
-    if not statement["transactions"]:
-        return error(
-            f"No transactions found in “{uploaded.filename}”. Its layout may differ from what the "
-            "parser expects; run `python categorize_statement.py --debug file.pdf` to see the raw lines."
-        )
+    if not statement["is_statement"] or not statement["transactions"]:
+        reason = statement["reason"] or "No transactions were found."
+        return error(f"“{uploaded.filename}”: {reason}", 422)
 
     try:
         get_categorizer().categorize(statement["transactions"])
@@ -98,7 +98,13 @@ def too_large(_error):
 
 
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Run the statement categorizer web app.")
+    # 8000 because macOS uses 5000 for AirPlay.
+    parser.add_argument("--port", type=int, default=8000)
+    args = parser.parse_args()
+
     get_categorizer()  # start loading the models right away
-    # Port 8000 because macOS uses 5000 for AirPlay. use_reloader=False so
-    # the (large) models are loaded once, not twice.
-    app.run(host="127.0.0.1", port=8000, debug=True, use_reloader=False, threaded=True)
+    # use_reloader=False so the (large) models are loaded once, not twice.
+    app.run(host="127.0.0.1", port=args.port, debug=True, use_reloader=False, threaded=True)

@@ -26,9 +26,13 @@ def print_statement(statement, name):
     for tx in txs:
         tree[tx["category"]][tx["subcategory"]].append(tx)
 
-    print(f"\n{name} — month {statement['month']}, {len(txs)} transactions")
+    print(f"\n{name} — {statement['kind']}, month {statement['month']}, {len(txs)} transactions, "
+          f"{statement['currency']}{' (read with OCR)' if statement['method'] == 'ocr' else ''}")
     if statement["closing_balance"] is not None:
         print(f"Closing balance: {statement['closing_balance']:,.2f}")
+    if statement["reconciled"] is not None:
+        print("Balances add up with the transactions." if statement["reconciled"]
+              else "Warning: opening/closing balance don't add up with the transactions found.")
     print("=" * 72)
     for cat, subs in sorted(tree.items(), key=lambda kv: -sum(t["amount"] for s in kv[1].values() for t in s)):
         cat_total = sum(t["amount"] for s in subs.values() for t in s)
@@ -50,9 +54,9 @@ def main():
     categorizer = get_categorizer()
     for path in args.pdfs:
         statement = extract_statement(path, debug=args.debug)
-        if not statement["transactions"]:
-            print(f"\nNo transactions found in {path}. Re-run with --debug and adjust "
-                  "DATE_LINE in statement_parser.py to match your bank's layout.\n")
+        if not statement["is_statement"] or not statement["transactions"]:
+            print(f"\n{path}: {statement['reason'] or 'no transactions found'}\n"
+                  "Re-run with --debug to see the lines the reader found.\n")
             continue
         categorizer.categorize(statement["transactions"])
         print_statement(statement, path)

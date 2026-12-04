@@ -1,0 +1,82 @@
+{
+ "month": "2026-11",
+ "opening": 200.0,
+ "closing": 2119.22,
+ "transactions": [
+  {
+   "date": "2026-11-02",
+   "amount": 43.66,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-11-02",
+   "amount": 7.51,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-11-03",
+   "amount": -2400.0,
+   "desc": "Gehalt November"
+  },
+  {
+   "date": "2026-11-07",
+   "amount": 34.05,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-11-09",
+   "amount": 2.33,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-11-11",
+   "amount": 25.96,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-11-12",
+   "amount": 82.92,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-11-14",
+   "amount": 73.44,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-11-20",
+   "amount": 25.07,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-11-23",
+   "amount": 29.85,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-11-24",
+   "amount": 81.07,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-11-25",
+   "amount": 5.58,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-11-27",
+   "amount": 40.06,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-11-29",
+   "amount": 4.66,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-11-30",
+   "amount": 24.62,
+   "desc": "EDEKA Center Mitte"
+  }
+ ]
+}

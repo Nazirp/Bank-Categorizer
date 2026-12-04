@@ -1,0 +1,132 @@
+{
+ "month": "2026-05",
+ "opening": 410.0,
+ "closing": 1732.78,
+ "transactions": [
+  {
+   "date": "2026-05-01",
+   "amount": -2300.0,
+   "desc": "Arbeitgeber GmbH Gehalt"
+  },
+  {
+   "date": "2026-05-03",
+   "amount": 34.2,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-05-05",
+   "amount": 12.7,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-05-05",
+   "amount": 79.69,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-05-06",
+   "amount": 68.51,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-05-08",
+   "amount": 8.43,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-05-09",
+   "amount": 81.72,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-05-11",
+   "amount": 42.36,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-05-14",
+   "amount": 37.54,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-05-14",
+   "amount": 33.38,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-05-15",
+   "amount": 8.38,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-05-16",
+   "amount": 89.11,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-05-17",
+   "amount": 28.0,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-05-22",
+   "amount": 70.99,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-05-23",
+   "amount": 60.1,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-05-23",
+   "amount": 35.82,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-05-27",
+   "amount": 16.21,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-05-27",
+   "amount": 76.76,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-05-29",
+   "amount": 75.92,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-05-29",
+   "amount": 15.59,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-05-29",
+   "amount": 9.4,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-05-30",
+   "amount": 22.11,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-05-31",
+   "amount": 21.32,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-05-31",
+   "amount": 37.05,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-05-31",
+   "amount": 11.93,
+   "desc": "REWE Markt"
+  }
+ ]
+}

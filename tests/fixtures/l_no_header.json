@@ -1,0 +1,142 @@
+{
+ "month": "2026-09",
+ "opening": null,
+ "closing": 834.49,
+ "transactions": [
+  {
+   "date": "2026-09-01",
+   "amount": -2600.0,
+   "desc": "Gehalt September"
+  },
+  {
+   "date": "2026-09-02",
+   "amount": 19.08,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-09-03",
+   "amount": 900.0,
+   "desc": "Miete"
+  },
+  {
+   "date": "2026-09-07",
+   "amount": 24.96,
+   "desc": "BVG Ticket App"
+  },
+  {
+   "date": "2026-09-08",
+   "amount": 15.38,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-09-08",
+   "amount": 23.74,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-09-09",
+   "amount": 58.72,
+   "desc": "Spotify AB"
+  },
+  {
+   "date": "2026-09-10",
+   "amount": 57.13,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-09-10",
+   "amount": 85.03,
+   "desc": "Netflix.com"
+  },
+  {
+   "date": "2026-09-14",
+   "amount": 69.2,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-09-14",
+   "amount": 59.17,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-09-15",
+   "amount": 70.91,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-09-16",
+   "amount": 8.44,
+   "desc": "EDEKA Center Mitte"
+  },
+  {
+   "date": "2026-09-17",
+   "amount": 43.2,
+   "desc": "Starbucks Coffee"
+  },
+  {
+   "date": "2026-09-17",
+   "amount": 40.49,
+   "desc": "Apotheke am Markt"
+  },
+  {
+   "date": "2026-09-18",
+   "amount": 5.48,
+   "desc": "IKEA Tempelhof"
+  },
+  {
+   "date": "2026-09-18",
+   "amount": 89.68,
+   "desc": "Zalando SE"
+  },
+  {
+   "date": "2026-09-22",
+   "amount": 84.85,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-09-24",
+   "amount": 58.97,
+   "desc": "Shell Station"
+  },
+  {
+   "date": "2026-09-25",
+   "amount": 42.24,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-09-25",
+   "amount": 10.75,
+   "desc": "REWE Markt"
+  },
+  {
+   "date": "2026-09-26",
+   "amount": 87.21,
+   "desc": "Burger King 1123"
+  },
+  {
+   "date": "2026-09-26",
+   "amount": 22.47,
+   "desc": "Lidl sagt Danke"
+  },
+  {
+   "date": "2026-09-26",
+   "amount": 2.1,
+   "desc": "DB Vertrieb GmbH"
+  },
+  {
+   "date": "2026-09-29",
+   "amount": 43.83,
+   "desc": "Rossmann Filiale 2231"
+  },
+  {
+   "date": "2026-09-30",
+   "amount": 83.68,
+   "desc": "Amazon EU S.a.r.l."
+  },
+  {
+   "date": "2026-09-30",
+   "amount": 58.8,
+   "desc": "EDEKA Center Mitte"
+  }
+ ]
+}

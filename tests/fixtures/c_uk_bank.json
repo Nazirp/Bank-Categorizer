@@ -1,0 +1,167 @@
+{
+ "month": "2026-06",
+ "opening": 812.33,
+ "closing": 1073.96,
+ "transactions": [
+  {
+   "date": "2026-06-02",
+   "amount": 145.0,
+   "desc": "DD COUNCIL TAX"
+  },
+  {
+   "date": "2026-06-03",
+   "amount": 82.06,
+   "desc": "SAINSBURYS"
+  },
+  {
+   "date": "2026-06-05",
+   "amount": 74.73,
+   "desc": "ASDA SUPERSTORE"
+  },
+  {
+   "date": "2026-06-06",
+   "amount": 69.93,
+   "desc": "AMAZON.CO.UK"
+  },
+  {
+   "date": "2026-06-06",
+   "amount": 71.44,
+   "desc": "NETFLIX.COM"
+  },
+  {
+   "date": "2026-06-06",
+   "amount": 4.42,
+   "desc": "PRET A MANGER"
+  },
+  {
+   "date": "2026-06-07",
+   "amount": 86.17,
+   "desc": "ASDA SUPERSTORE"
+  },
+  {
+   "date": "2026-06-07",
+   "amount": 56.92,
+   "desc": "COSTA COFFEE"
+  },
+  {
+   "date": "2026-06-08",
+   "amount": 47.55,
+   "desc": "TFL TRAVEL CH"
+  },
+  {
+   "date": "2026-06-08",
+   "amount": 19.31,
+   "desc": "COSTA COFFEE"
+  },
+  {
+   "date": "2026-06-09",
+   "amount": 34.27,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-06-11",
+   "amount": 55.96,
+   "desc": "TFL TRAVEL CH"
+  },
+  {
+   "date": "2026-06-11",
+   "amount": 72.47,
+   "desc": "SAINSBURYS"
+  },
+  {
+   "date": "2026-06-12",
+   "amount": 89.09,
+   "desc": "TESCO STORES 3021"
+  },
+  {
+   "date": "2026-06-12",
+   "amount": 21.4,
+   "desc": "SAINSBURYS"
+  },
+  {
+   "date": "2026-06-15",
+   "amount": 86.04,
+   "desc": "AMAZON.CO.UK"
+  },
+  {
+   "date": "2026-06-16",
+   "amount": 72.37,
+   "desc": "AMAZON.CO.UK"
+  },
+  {
+   "date": "2026-06-16",
+   "amount": 15.72,
+   "desc": "AMAZON.CO.UK"
+  },
+  {
+   "date": "2026-06-18",
+   "amount": 70.56,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-06-18",
+   "amount": 3.88,
+   "desc": "PRET A MANGER"
+  },
+  {
+   "date": "2026-06-19",
+   "amount": 72.97,
+   "desc": "COSTA COFFEE"
+  },
+  {
+   "date": "2026-06-21",
+   "amount": 63.27,
+   "desc": "SAINSBURYS"
+  },
+  {
+   "date": "2026-06-23",
+   "amount": 82.44,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-06-24",
+   "amount": 42.76,
+   "desc": "NETFLIX.COM"
+  },
+  {
+   "date": "2026-06-24",
+   "amount": 65.78,
+   "desc": "SAINSBURYS"
+  },
+  {
+   "date": "2026-06-25",
+   "amount": 28.23,
+   "desc": "UBER *TRIP"
+  },
+  {
+   "date": "2026-06-26",
+   "amount": 72.93,
+   "desc": "TFL TRAVEL CH"
+  },
+  {
+   "date": "2026-06-26",
+   "amount": 43.56,
+   "desc": "BOOTS 1123"
+  },
+  {
+   "date": "2026-06-26",
+   "amount": 44.07,
+   "desc": "TFL TRAVEL CH"
+  },
+  {
+   "date": "2026-06-26",
+   "amount": -2100.0,
+   "desc": "SALARY ACME LTD"
+  },
+  {
+   "date": "2026-06-27",
+   "amount": 67.11,
+   "desc": "NETFLIX.COM"
+  },
+  {
+   "date": "2026-06-29",
+   "amount": 75.96,
+   "desc": "ASDA SUPERSTORE"
+  }
+ ]
+}
